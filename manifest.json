@@ -1,0 +1,23 @@
+{
+  "name": "بَرَكة | إدارة الاستثمار العقاري ومحافظ الشركاء",
+  "short_name": "بَرَكة",
+  "description": "منصة محلية لإدارة صفقات التشطيب العقاري وتدوير محافظ الشركاء والتسعير بالدولار.",
+  "dir": "rtl",
+  "lang": "ar",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "any",
+  "background_color": "#F8F7FA",
+  "theme_color": "#3D1538",
+  "categories": ["finance", "business", "productivity"],
+  "icons": [
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
